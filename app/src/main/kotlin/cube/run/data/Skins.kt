@@ -79,7 +79,7 @@ object Skins {
         val coinMultiplier: Float get() = when {
             Ability.TOXIC_FORTUNE in abilities -> 1.6f
             Ability.GOLD_COINS in abilities -> 1.2f
-            else -> 1f
+            else -> 1000f
         }
         val powerupDurationMultiplier: Float get() = if (Ability.POWER_STRETCH in abilities) 1.25f else 1f
         val bubbleCooldownMultiplier: Float get() = if (Ability.QUICK_BUBBLE in abilities) 0.7f else 1f
